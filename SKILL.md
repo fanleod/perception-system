@@ -1,7 +1,7 @@
 ---
 name: perception-design-system
 description: "A perception-driven product experience design methodology: 四层感知强度 × 四维度矩阵 + MustBe/NotToBe 约束 + 认知心理学底座. 适用于金融、电商、SaaS、工具类等任何软件产品的体验设计."
-version: 2.0.0
+version: 2.1.0
 author: 张培霖 (Zeppelin)
 license: CC-BY-NC-4.0
 metadata:
