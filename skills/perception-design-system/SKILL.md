@@ -1,5 +1,5 @@
 ---
-name: perception-system
+name: perception-design-system
 description: "Use when designing products that require user perception strategy — trust, safety, transparency, rhythm. 培霖's proprietary perception system framework: 四层感知强度×四维度矩阵 + MustBe/NotToBe 约束 + 架构闭环."
 version: 2.0.0
 author: 张培霖 (Zeppelin)
